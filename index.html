@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus sites favoritos</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1{
+            color: #003366;
+        }
+
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card{
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+            width: 250px;
+            padding: 15px;
+        }
+
+        .card img{
+            width: 100%;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        .card a{
+            text-decoration: none;
+            color: #0066cc;
+            font-weight: bold;
+        }
+
+        .card a:hover{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Título principal da página -->
+    <h1>Meus sites favoritos: Vicente Paulo</h1>
+
+    <div class="container">
+
+        <!-- Site 1 -->
+        <div class="card">
+            <h2>YouTube</h2>
+
+            <!-- Imagem do site -->
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="youtube.jpg" alt="YouTube">
+            </a>
+
+            <!-- Link do site -->
+            <p>
+                <a href="https://www.youtube.com" target="_blank">
+                    Acessar YouTube
+                </a>
+            </p>
+        </div>
+
+        <!-- Site 2 -->
+        <div class="card">
+            <h2>Google</h2>
+
+            <a href="https://www.google.com" target="_blank">
+                <img src="google.jpg" alt="Google">
+            </a>
+
+            <p>
+                <a href="https://www.google.com" target="_blank">
+                    Acessar Google
+                </a>
+            </p>
+        </div>
+
+        <!-- Site 3 -->
+        <div class="card">
+            <h2>Instagram</h2>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="instagram.jpg" alt="Instagram">
+            </a>
+
+            <p>
+                <a href="https://www.instagram.com" target="_blank">
+                    Acessar Instagram
+                </a>
+            </p>
+        </div>
+
+        <!-- Site 4 -->
+        <div class="card">
+            <h2>Netflix</h2>
+
+            <a href="https://www.netflix.com/br/" target="_blank">
+                <img src="netflix.jpg" alt="Netflix">
+            </a>
+
+            <p>
+                <a href="https://www.netflix.com/br/" target="_blank">
+                    Acessar Netflix
+                </a>
+            </p>
+        </div>
+
+        <!-- Site 5 -->
+        <div class="card">
+            <h2>ChatGPT</h2>
+
+            <a href="https://chatgpt.com/" target="_blank">
+                <img src="chatgpt.jpg" alt="ChatGPT">
+            </a>
+
+            <p>
+                <a href="https://chatgpt.com/" target="_blank">
+                    Acessar ChatGPT
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
